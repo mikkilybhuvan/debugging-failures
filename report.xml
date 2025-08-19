@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" errors="1">
+	<testsuite name="testfailure_debugings" tests="0" failures="0" errors="0" id="0" hostname="Chetan" time="0.000" timestamp="2025-08-18T19:35:01+05:30"></testsuite>
+	<testsuite name="testfailure_debugings/Debug" tests="1" failures="0" errors="1" id="1" hostname="Chetan" time="0.000" timestamp="2025-08-18T19:35:01+05:30">
+		<testcase name="Failure" classname="testfailure_debugings/Debug" time="0.000">
+			<error message="Runtime error"><![CDATA[go : # testfailure_debugings/Debug_test [testfailure_debugings/Debug.test]
+At line:1 char:1
++ go test -v ./... 2>&1 | go-junit-report > report.xml
++ ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (# testfailure_d...ngs/Debug.test]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Debug\Debug_test.go:6:9: undefined: Add
+Debug\Debug_test.go:14:9: undefined: Sub
+Debug\Debug_test.go:22:9: undefined: Mul
+Debug\Debug_test.go:33:14: undefined: Div
+Debug\Debug_test.go:44:12: undefined: Div]]></error>
+		</testcase>
+	</testsuite>
+</testsuites>
